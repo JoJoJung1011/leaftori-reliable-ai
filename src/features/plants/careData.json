@@ -1,0 +1,989 @@
+[
+  {
+    "id": "monstera",
+    "scientificName": "Monstera deliciosa",
+    "name": "Monstera",
+    "commonNames": [
+      "Monstera"
+    ],
+    "synonyms": [],
+    "light": "Moderate to bright indirect light; protect from direct sun.",
+    "water": "Let the upper quarter to one-third of the mix dry before watering thoroughly.",
+    "note": "Provide climbing support; no major problems reported in the source.",
+    "commonProblems": [
+      "Provide climbing support; no major problems reported in the source."
+    ],
+    "cultivationMethods": [
+      "Traditional soil"
+    ],
+    "drainage": "Use a pot with drainage holes. Remove excess water in contact with the pot base after watering; keep humidity-tray water below the pot.",
+    "source": "https://plants.ces.ncsu.edu/plants/monstera-deliciosa/",
+    "sources": [
+      {
+        "title": "NC State Extension · Monstera deliciosa",
+        "url": "https://plants.ces.ncsu.edu/plants/monstera-deliciosa/"
+      },
+      {
+        "title": "University of Maryland Extension · Watering indoor plants",
+        "url": "https://www.extension.umd.edu/resource/watering-indoor-plants"
+      }
+    ],
+    "lastReviewed": "2026-11-04"
+  },
+  {
+    "id": "pothos",
+    "scientificName": "Epipremnum aureum",
+    "name": "Golden pothos",
+    "commonNames": [
+      "Golden pothos",
+      "Pothos",
+      "Devil's ivy"
+    ],
+    "synonyms": [
+      "Scindapsus aureus"
+    ],
+    "light": "Bright indirect light; tolerates lower light.",
+    "water": "Let the potting mix dry between waterings.",
+    "note": "Watch for mealybugs and scale; excessive water can damage roots.",
+    "commonProblems": [
+      "Watch for mealybugs and scale; excessive water can damage roots."
+    ],
+    "cultivationMethods": [
+      "Traditional soil"
+    ],
+    "drainage": "Use a pot with drainage holes. Remove excess water in contact with the pot base after watering; keep humidity-tray water below the pot.",
+    "source": "https://plants.ces.ncsu.edu/plants/epipremnum-aureum/",
+    "sources": [
+      {
+        "title": "NC State Extension · Epipremnum aureum",
+        "url": "https://plants.ces.ncsu.edu/plants/epipremnum-aureum/"
+      },
+      {
+        "title": "University of Maryland Extension · Watering indoor plants",
+        "url": "https://www.extension.umd.edu/resource/watering-indoor-plants"
+      }
+    ],
+    "lastReviewed": "2026-11-04"
+  },
+  {
+    "id": "rubber",
+    "scientificName": "Ficus elastica",
+    "name": "Rubber plant",
+    "commonNames": [
+      "Rubber plant",
+      "Indian rubber plant"
+    ],
+    "synonyms": [],
+    "light": "Bright indirect light or partial shade; protect from afternoon sun.",
+    "water": "Check moisture before watering; avoid overwatering and reduce water in dormancy.",
+    "note": "Cold drafts and overwatering can cause leaf loss; some old lower leaves drop naturally.",
+    "commonProblems": [
+      "Cold drafts and overwatering can cause leaf loss; some old lower leaves drop naturally."
+    ],
+    "cultivationMethods": [
+      "Traditional soil"
+    ],
+    "drainage": "Use a pot with drainage holes. Remove excess water in contact with the pot base after watering; keep humidity-tray water below the pot.",
+    "source": "https://plants.ces.ncsu.edu/plants/ficus-elastica/",
+    "sources": [
+      {
+        "title": "NC State Extension · Ficus elastica",
+        "url": "https://plants.ces.ncsu.edu/plants/ficus-elastica/"
+      },
+      {
+        "title": "University of Maryland Extension · Watering indoor plants",
+        "url": "https://www.extension.umd.edu/resource/watering-indoor-plants"
+      }
+    ],
+    "lastReviewed": "2026-11-04"
+  },
+  {
+    "id": "snake",
+    "scientificName": "Dracaena trifasciata",
+    "name": "Snake plant",
+    "commonNames": [
+      "Snake plant",
+      "Mother-in-law's tongue"
+    ],
+    "synonyms": [
+      "Sansevieria trifasciata"
+    ],
+    "light": "Tolerates low light and some direct sun; change exposure gradually.",
+    "water": "Let the mix dry between waterings; use less water during winter.",
+    "note": "Watch for mealybugs and spider mites; excess water can cause root rot.",
+    "commonProblems": [
+      "Watch for mealybugs and spider mites; excess water can cause root rot."
+    ],
+    "cultivationMethods": [
+      "Traditional soil"
+    ],
+    "drainage": "Use a pot with drainage holes. Remove excess water in contact with the pot base after watering; keep humidity-tray water below the pot.",
+    "source": "https://plants.ces.ncsu.edu/plants/dracaena-trifasciata/",
+    "sources": [
+      {
+        "title": "NC State Extension · Dracaena trifasciata",
+        "url": "https://plants.ces.ncsu.edu/plants/dracaena-trifasciata/"
+      },
+      {
+        "title": "University of Maryland Extension · Watering indoor plants",
+        "url": "https://www.extension.umd.edu/resource/watering-indoor-plants"
+      }
+    ],
+    "lastReviewed": "2026-11-04"
+  },
+  {
+    "id": "zamioculcas-zamiifolia",
+    "scientificName": "Zamioculcas zamiifolia",
+    "name": "ZZ plant",
+    "commonNames": [
+      "ZZ plant"
+    ],
+    "synonyms": [
+      "Caladium zamiifolium",
+      "Zamioculcas lanceolata",
+      "Zamioculcas loddigesii"
+    ],
+    "light": "Bright indirect light is preferred; low light tolerated.",
+    "water": "Allow the mix to dry before watering; check rather than follow a fixed schedule.",
+    "note": "Direct sun can scorch leaves; check for scale and avoid waterlogged roots.",
+    "commonProblems": [
+      "Direct sun can scorch leaves; check for scale and avoid waterlogged roots."
+    ],
+    "cultivationMethods": [
+      "Traditional soil"
+    ],
+    "drainage": "Use a pot with drainage holes. Remove excess water in contact with the pot base after watering; keep humidity-tray water below the pot.",
+    "source": "https://plants.ces.ncsu.edu/plants/zamioculcas-zamiifolia/",
+    "sources": [
+      {
+        "title": "NC State Extension · Zamioculcas zamiifolia",
+        "url": "https://plants.ces.ncsu.edu/plants/zamioculcas-zamiifolia/"
+      },
+      {
+        "title": "University of Maryland Extension · Watering indoor plants",
+        "url": "https://www.extension.umd.edu/resource/watering-indoor-plants"
+      }
+    ],
+    "lastReviewed": "2026-11-04"
+  },
+  {
+    "id": "chlorophytum-comosum",
+    "scientificName": "Chlorophytum comosum",
+    "name": "Spider plant",
+    "commonNames": [
+      "Spider plant"
+    ],
+    "synonyms": [
+      "Anthericum Comosum"
+    ],
+    "light": "Medium indirect light; avoid direct sun.",
+    "water": "Keep the mix moist with drainage; reduce watering during winter.",
+    "note": "Fluoride and chlorine in water may contribute to tip burn.",
+    "commonProblems": [
+      "Fluoride and chlorine in water may contribute to tip burn."
+    ],
+    "cultivationMethods": [
+      "Traditional soil"
+    ],
+    "drainage": "Use a pot with drainage holes. Remove excess water in contact with the pot base after watering; keep humidity-tray water below the pot.",
+    "source": "https://plants.ces.ncsu.edu/plants/chlorophytum-comosum/",
+    "sources": [
+      {
+        "title": "NC State Extension · Chlorophytum comosum",
+        "url": "https://plants.ces.ncsu.edu/plants/chlorophytum-comosum/"
+      },
+      {
+        "title": "University of Maryland Extension · Watering indoor plants",
+        "url": "https://www.extension.umd.edu/resource/watering-indoor-plants"
+      }
+    ],
+    "lastReviewed": "2026-11-04"
+  },
+  {
+    "id": "ficus-lyrata",
+    "scientificName": "Ficus lyrata",
+    "name": "Fiddle-leaf fig",
+    "commonNames": [
+      "Fiddle-leaf fig"
+    ],
+    "synonyms": [
+      "Ficus pandurata"
+    ],
+    "light": "Bright indirect light or partial shade; protect from afternoon sun.",
+    "water": "Maintain moist, draining mix without overwatering.",
+    "note": "Water extremes can cause leaf loss; inspect for scale, mites and mealybugs.",
+    "commonProblems": [
+      "Water extremes can cause leaf loss; inspect for scale, mites and mealybugs."
+    ],
+    "cultivationMethods": [
+      "Traditional soil"
+    ],
+    "drainage": "Use a pot with drainage holes. Remove excess water in contact with the pot base after watering; keep humidity-tray water below the pot.",
+    "source": "https://plants.ces.ncsu.edu/plants/ficus-lyrata/",
+    "sources": [
+      {
+        "title": "NC State Extension · Ficus lyrata",
+        "url": "https://plants.ces.ncsu.edu/plants/ficus-lyrata/"
+      },
+      {
+        "title": "University of Maryland Extension · Watering indoor plants",
+        "url": "https://www.extension.umd.edu/resource/watering-indoor-plants"
+      }
+    ],
+    "lastReviewed": "2026-11-04"
+  },
+  {
+    "id": "crassula-ovata",
+    "scientificName": "Crassula ovata",
+    "name": "Jade plant",
+    "commonNames": [
+      "Jade plant"
+    ],
+    "synonyms": [
+      "Crassula argentea"
+    ],
+    "light": "Bright light in a sunny indoor position with afternoon protection.",
+    "water": "Water moderately when the mix is dry; reduce in fall and winter.",
+    "note": "Overwatering can cause leaf loss and root rot; inspect for mealybugs and scale.",
+    "commonProblems": [
+      "Overwatering can cause leaf loss and root rot; inspect for mealybugs and scale."
+    ],
+    "cultivationMethods": [
+      "Traditional soil"
+    ],
+    "drainage": "Use a pot with drainage holes. Remove excess water in contact with the pot base after watering; keep humidity-tray water below the pot.",
+    "source": "https://plants.ces.ncsu.edu/plants/crassula-ovata/",
+    "sources": [
+      {
+        "title": "NC State Extension · Crassula ovata",
+        "url": "https://plants.ces.ncsu.edu/plants/crassula-ovata/"
+      },
+      {
+        "title": "University of Maryland Extension · Watering indoor plants",
+        "url": "https://www.extension.umd.edu/resource/watering-indoor-plants"
+      }
+    ],
+    "lastReviewed": "2026-11-04"
+  },
+  {
+    "id": "aloe-vera",
+    "scientificName": "Aloe vera",
+    "name": "Aloe vera",
+    "commonNames": [
+      "Aloe vera"
+    ],
+    "synonyms": [
+      "Aloe barbadensis",
+      "Aloe barbadensis var. chinensis",
+      "Aloe perfoliata var. barbadensis",
+      "Aloe perfoliata var. vera"
+    ],
+    "light": "Sun to partial shade; adapt gradually to stronger light.",
+    "water": "Let the mix dry completely between waterings; water less in winter.",
+    "note": "Excess water can cause root rot; watch for mealybugs and aphids.",
+    "commonProblems": [
+      "Excess water can cause root rot; watch for mealybugs and aphids."
+    ],
+    "cultivationMethods": [
+      "Traditional soil"
+    ],
+    "drainage": "Use a pot with drainage holes. Remove excess water in contact with the pot base after watering; keep humidity-tray water below the pot.",
+    "source": "https://plants.ces.ncsu.edu/plants/aloe-vera/",
+    "sources": [
+      {
+        "title": "NC State Extension · Aloe vera",
+        "url": "https://plants.ces.ncsu.edu/plants/aloe-vera/"
+      },
+      {
+        "title": "University of Maryland Extension · Watering indoor plants",
+        "url": "https://www.extension.umd.edu/resource/watering-indoor-plants"
+      }
+    ],
+    "lastReviewed": "2026-11-04"
+  },
+  {
+    "id": "pilea-peperomioides",
+    "scientificName": "Pilea peperomioides",
+    "name": "Chinese money plant",
+    "commonNames": [
+      "Chinese money plant"
+    ],
+    "synonyms": [],
+    "light": "Bright indirect light.",
+    "water": "Maintain moist, well-drained mix without saturating it.",
+    "note": "Overwatering can cause root rot; low light can cause leggy growth.",
+    "commonProblems": [
+      "Overwatering can cause root rot; low light can cause leggy growth."
+    ],
+    "cultivationMethods": [
+      "Traditional soil"
+    ],
+    "drainage": "Use a pot with drainage holes. Remove excess water in contact with the pot base after watering; keep humidity-tray water below the pot.",
+    "source": "https://plants.ces.ncsu.edu/plants/pilea-peperomioides/",
+    "sources": [
+      {
+        "title": "NC State Extension · Pilea peperomioides",
+        "url": "https://plants.ces.ncsu.edu/plants/pilea-peperomioides/"
+      },
+      {
+        "title": "University of Maryland Extension · Watering indoor plants",
+        "url": "https://www.extension.umd.edu/resource/watering-indoor-plants"
+      }
+    ],
+    "lastReviewed": "2026-11-04"
+  },
+  {
+    "id": "peperomia-obtusifolia",
+    "scientificName": "Peperomia obtusifolia",
+    "name": "Baby rubber plant",
+    "commonNames": [
+      "Baby rubber plant"
+    ],
+    "synonyms": [
+      "Piper obtusifolium",
+      "Rhynchophorum obtusifolium"
+    ],
+    "light": "Bright indirect light; strong direct sun can scorch leaves.",
+    "water": "Let the mix become drier between checks, but avoid prolonged extremes of wetness or dryness.",
+    "note": "Overwatering can cause yellow leaves and root rot; inspect for mites and mealybugs.",
+    "commonProblems": [
+      "Overwatering can cause yellow leaves and root rot; inspect for mites and mealybugs."
+    ],
+    "cultivationMethods": [
+      "Traditional soil"
+    ],
+    "drainage": "Use a pot with drainage holes. Remove excess water in contact with the pot base after watering; keep humidity-tray water below the pot.",
+    "source": "https://plants.ces.ncsu.edu/plants/peperomia-obtusifolia/",
+    "sources": [
+      {
+        "title": "NC State Extension · Peperomia obtusifolia",
+        "url": "https://plants.ces.ncsu.edu/plants/peperomia-obtusifolia/"
+      },
+      {
+        "title": "University of Maryland Extension · Watering indoor plants",
+        "url": "https://www.extension.umd.edu/resource/watering-indoor-plants"
+      }
+    ],
+    "lastReviewed": "2026-11-04"
+  },
+  {
+    "id": "dieffenbachia-seguine",
+    "scientificName": "Dieffenbachia seguine",
+    "name": "Dumb cane",
+    "commonNames": [
+      "Dumb cane"
+    ],
+    "synonyms": [
+      "Dieffenbachia amoena",
+      "Dieffenbachia maculata",
+      "Dieffenbachia picta"
+    ],
+    "light": "Indirect light; protect from direct sun and cold drafts.",
+    "water": "Water thoroughly after the upper inch of mix has dried.",
+    "note": "Check for mites, scale and aphids; persistent wetness can damage roots.",
+    "commonProblems": [
+      "Check for mites, scale and aphids; persistent wetness can damage roots."
+    ],
+    "cultivationMethods": [
+      "Traditional soil"
+    ],
+    "drainage": "Use a pot with drainage holes. Remove excess water in contact with the pot base after watering; keep humidity-tray water below the pot.",
+    "source": "https://plants.ces.ncsu.edu/plants/dieffenbachia-seguine/",
+    "sources": [
+      {
+        "title": "NC State Extension · Dieffenbachia seguine",
+        "url": "https://plants.ces.ncsu.edu/plants/dieffenbachia-seguine/"
+      },
+      {
+        "title": "University of Maryland Extension · Watering indoor plants",
+        "url": "https://www.extension.umd.edu/resource/watering-indoor-plants"
+      }
+    ],
+    "lastReviewed": "2026-11-04"
+  },
+  {
+    "id": "schefflera-arboricola",
+    "scientificName": "Heptapleurum arboricola",
+    "name": "Dwarf umbrella tree",
+    "commonNames": [
+      "Dwarf umbrella tree"
+    ],
+    "synonyms": [
+      "Schefflera arboricola"
+    ],
+    "light": "Bright filtered light; direct indoor sun can burn leaves.",
+    "water": "Let the mix dry before watering thoroughly.",
+    "note": "Both too much and too little water can cause leaf drop; check for mites and scale.",
+    "commonProblems": [
+      "Both too much and too little water can cause leaf drop; check for mites and scale."
+    ],
+    "cultivationMethods": [
+      "Traditional soil"
+    ],
+    "drainage": "Use a pot with drainage holes. Remove excess water in contact with the pot base after watering; keep humidity-tray water below the pot.",
+    "source": "https://plants.ces.ncsu.edu/plants/schefflera-arboricola/",
+    "sources": [
+      {
+        "title": "NC State Extension · Heptapleurum arboricola",
+        "url": "https://plants.ces.ncsu.edu/plants/schefflera-arboricola/"
+      },
+      {
+        "title": "University of Maryland Extension · Watering indoor plants",
+        "url": "https://www.extension.umd.edu/resource/watering-indoor-plants"
+      }
+    ],
+    "lastReviewed": "2026-11-04"
+  },
+  {
+    "id": "dracaena-fragrans",
+    "scientificName": "Dracaena fragrans",
+    "name": "Corn plant",
+    "commonNames": [
+      "Corn plant"
+    ],
+    "synonyms": [
+      "Dracaena deremensis",
+      "Dracaena massangeana"
+    ],
+    "light": "Moderate to bright filtered light; avoid harsh direct sun.",
+    "water": "Maintain moist mix during growth and reduce water in winter.",
+    "note": "Fluoride and accumulated salts may contribute to brown leaves.",
+    "commonProblems": [
+      "Fluoride and accumulated salts may contribute to brown leaves."
+    ],
+    "cultivationMethods": [
+      "Traditional soil"
+    ],
+    "drainage": "Use a pot with drainage holes. Remove excess water in contact with the pot base after watering; keep humidity-tray water below the pot.",
+    "source": "https://plants.ces.ncsu.edu/plants/dracaena-fragrans/",
+    "sources": [
+      {
+        "title": "NC State Extension · Dracaena fragrans",
+        "url": "https://plants.ces.ncsu.edu/plants/dracaena-fragrans/"
+      },
+      {
+        "title": "University of Maryland Extension · Watering indoor plants",
+        "url": "https://www.extension.umd.edu/resource/watering-indoor-plants"
+      }
+    ],
+    "lastReviewed": "2026-11-04"
+  },
+  {
+    "id": "chamaedorea-elegans",
+    "scientificName": "Chamaedorea elegans",
+    "name": "Parlor palm",
+    "commonNames": [
+      "Parlor palm"
+    ],
+    "synonyms": [
+      "Collinia elegans",
+      "Neanthe bella"
+    ],
+    "light": "Bright indirect light; tolerates lower light.",
+    "water": "Let the mix dry slightly between waterings; avoid overwatering.",
+    "note": "Protect from cold drafts; inspect for red spider mites and mealybugs.",
+    "commonProblems": [
+      "Protect from cold drafts; inspect for red spider mites and mealybugs."
+    ],
+    "cultivationMethods": [
+      "Traditional soil"
+    ],
+    "drainage": "Use a pot with drainage holes. Remove excess water in contact with the pot base after watering; keep humidity-tray water below the pot.",
+    "source": "https://plants.ces.ncsu.edu/plants/chamaedorea-elegans/",
+    "sources": [
+      {
+        "title": "NC State Extension · Chamaedorea elegans",
+        "url": "https://plants.ces.ncsu.edu/plants/chamaedorea-elegans/"
+      },
+      {
+        "title": "University of Maryland Extension · Watering indoor plants",
+        "url": "https://www.extension.umd.edu/resource/watering-indoor-plants"
+      }
+    ],
+    "lastReviewed": "2026-11-04"
+  },
+  {
+    "id": "beaucarnea-recurvata",
+    "scientificName": "Beaucarnea recurvata",
+    "name": "Ponytail palm",
+    "commonNames": [
+      "Ponytail palm"
+    ],
+    "synonyms": [],
+    "light": "A sunny window; adapt gradually before moving outdoors.",
+    "water": "Let the mix dry between thorough waterings; greatly reduce water in winter.",
+    "note": "Check for scale, mealybugs and mites; stem rot and leaf spots may occur.",
+    "commonProblems": [
+      "Check for scale, mealybugs and mites; stem rot and leaf spots may occur."
+    ],
+    "cultivationMethods": [
+      "Traditional soil"
+    ],
+    "drainage": "Use a pot with drainage holes. Remove excess water in contact with the pot base after watering; keep humidity-tray water below the pot.",
+    "source": "https://plants.ces.ncsu.edu/plants/beaucarnea-recurvata/",
+    "sources": [
+      {
+        "title": "NC State Extension · Beaucarnea recurvata",
+        "url": "https://plants.ces.ncsu.edu/plants/beaucarnea-recurvata/"
+      },
+      {
+        "title": "University of Maryland Extension · Watering indoor plants",
+        "url": "https://www.extension.umd.edu/resource/watering-indoor-plants"
+      }
+    ],
+    "lastReviewed": "2026-11-04"
+  },
+  {
+    "id": "anthurium-andraeanum",
+    "scientificName": "Anthurium andraeanum",
+    "name": "Flamingo flower",
+    "commonNames": [
+      "Flamingo flower"
+    ],
+    "synonyms": [
+      "Anthurium andraeanum var. atrosanguineum",
+      "Anthurium venustum"
+    ],
+    "light": "Bright indirect light; direct sun can scorch leaves.",
+    "water": "Water when the upper inch of mix feels dry.",
+    "note": "Poor drainage or overwatering can cause yellowing and root rot; inspect for pests.",
+    "commonProblems": [
+      "Poor drainage or overwatering can cause yellowing and root rot; inspect for pests."
+    ],
+    "cultivationMethods": [
+      "Traditional soil"
+    ],
+    "drainage": "Use a pot with drainage holes. Remove excess water in contact with the pot base after watering; keep humidity-tray water below the pot.",
+    "source": "https://plants.ces.ncsu.edu/plants/anthurium-andraeanum/",
+    "sources": [
+      {
+        "title": "NC State Extension · Anthurium andraeanum",
+        "url": "https://plants.ces.ncsu.edu/plants/anthurium-andraeanum/"
+      },
+      {
+        "title": "University of Maryland Extension · Watering indoor plants",
+        "url": "https://www.extension.umd.edu/resource/watering-indoor-plants"
+      }
+    ],
+    "lastReviewed": "2026-11-04"
+  },
+  {
+    "id": "tradescantia-zebrina",
+    "scientificName": "Tradescantia zebrina",
+    "name": "Inch plant",
+    "commonNames": [
+      "Inch plant",
+      "Zebra plant"
+    ],
+    "synonyms": [
+      "Commelina zebrina",
+      "Cyanotis zebrina"
+    ],
+    "light": "Filtered sunlight; too little light can reduce color.",
+    "water": "Let the mix dry between waterings and reduce water in winter.",
+    "note": "Soggy mix can cause stem and root rot; check for mites, aphids and scale.",
+    "commonProblems": [
+      "Soggy mix can cause stem and root rot; check for mites, aphids and scale."
+    ],
+    "cultivationMethods": [
+      "Traditional soil"
+    ],
+    "drainage": "Use a pot with drainage holes. Remove excess water in contact with the pot base after watering; keep humidity-tray water below the pot.",
+    "source": "https://plants.ces.ncsu.edu/plants/tradescantia-zebrina/",
+    "sources": [
+      {
+        "title": "NC State Extension · Tradescantia zebrina",
+        "url": "https://plants.ces.ncsu.edu/plants/tradescantia-zebrina/"
+      },
+      {
+        "title": "University of Maryland Extension · Watering indoor plants",
+        "url": "https://www.extension.umd.edu/resource/watering-indoor-plants"
+      }
+    ],
+    "lastReviewed": "2026-11-04"
+  },
+  {
+    "id": "hoya-carnosa",
+    "scientificName": "Hoya carnosa",
+    "name": "Wax plant",
+    "commonNames": [
+      "Wax plant"
+    ],
+    "synonyms": [
+      "Hoya compacta",
+      "Hoya intermedia"
+    ],
+    "light": "Bright indirect light throughout the year.",
+    "water": "Let a loose, fast-draining mix dry between waterings.",
+    "note": "Wet and dry extremes can cause leaf loss; check for mealybugs and fungus gnats.",
+    "commonProblems": [
+      "Wet and dry extremes can cause leaf loss; check for mealybugs and fungus gnats."
+    ],
+    "cultivationMethods": [
+      "Traditional soil"
+    ],
+    "drainage": "Use a pot with drainage holes. Remove excess water in contact with the pot base after watering; keep humidity-tray water below the pot.",
+    "source": "https://plants.ces.ncsu.edu/plants/hoya-carnosa/",
+    "sources": [
+      {
+        "title": "NC State Extension · Hoya carnosa",
+        "url": "https://plants.ces.ncsu.edu/plants/hoya-carnosa/"
+      },
+      {
+        "title": "University of Maryland Extension · Watering indoor plants",
+        "url": "https://www.extension.umd.edu/resource/watering-indoor-plants"
+      }
+    ],
+    "lastReviewed": "2026-11-04"
+  },
+  {
+    "id": "philodendron-hederaceum",
+    "scientificName": "Philodendron hederaceum",
+    "name": "Heartleaf philodendron",
+    "commonNames": [
+      "Heartleaf philodendron"
+    ],
+    "synonyms": [
+      "Philodendron micans",
+      "Philodendron oxycardium",
+      "Philodendron scandens",
+      "Philodendron scandens f. micans",
+      "Philodendron scandens subsp. oxycardium"
+    ],
+    "light": "Medium indirect light; tolerates lower light.",
+    "water": "Keep the mix slightly moist and reduce watering in winter.",
+    "note": "Overly wet mix can cause root rot; inspect for aphids, mites and scale.",
+    "commonProblems": [
+      "Overly wet mix can cause root rot; inspect for aphids, mites and scale."
+    ],
+    "cultivationMethods": [
+      "Traditional soil"
+    ],
+    "drainage": "Use a pot with drainage holes. Remove excess water in contact with the pot base after watering; keep humidity-tray water below the pot.",
+    "source": "https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/",
+    "sources": [
+      {
+        "title": "NC State Extension · Philodendron hederaceum",
+        "url": "https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/"
+      },
+      {
+        "title": "University of Maryland Extension · Watering indoor plants",
+        "url": "https://www.extension.umd.edu/resource/watering-indoor-plants"
+      }
+    ],
+    "lastReviewed": "2026-11-04"
+  },
+  {
+    "id": "maranta-leuconeura",
+    "scientificName": "Maranta leuconeura",
+    "name": "Prayer plant",
+    "commonNames": [
+      "Prayer plant"
+    ],
+    "synonyms": [
+      "Maranta kerchoveana",
+      "Maranta leuconeura var. erythroneura",
+      "Maranta leuconeura var. kerchoveana",
+      "Maranta leuconeura var. massangeana"
+    ],
+    "light": "Bright indirect light; avoid direct sun.",
+    "water": "Keep mix evenly moist during growth; reduce water in winter and let it dry more between checks.",
+    "note": "Low humidity and excess fertilizer can damage leaves; poor drainage can cause root rot.",
+    "commonProblems": [
+      "Low humidity and excess fertilizer can damage leaves; poor drainage can cause root rot."
+    ],
+    "cultivationMethods": [
+      "Traditional soil"
+    ],
+    "drainage": "Use a pot with drainage holes. Remove excess water in contact with the pot base after watering; keep humidity-tray water below the pot.",
+    "source": "https://plants.ces.ncsu.edu/plants/maranta-leuconeura/",
+    "sources": [
+      {
+        "title": "NC State Extension · Maranta leuconeura",
+        "url": "https://plants.ces.ncsu.edu/plants/maranta-leuconeura/"
+      },
+      {
+        "title": "University of Maryland Extension · Watering indoor plants",
+        "url": "https://www.extension.umd.edu/resource/watering-indoor-plants"
+      }
+    ],
+    "lastReviewed": "2026-11-04"
+  },
+  {
+    "id": "cyperus-papyrus",
+    "scientificName": "Cyperus papyrus",
+    "name": "Papyrus",
+    "commonNames": [
+      "Papyrus"
+    ],
+    "synonyms": [
+      "Chlorocyperus papyrus"
+    ],
+    "light": "Sun to partial shade; use a sunny indoor window.",
+    "water": "Keep consistently moist. In bog cultivation, a container may stand in a water-filled tray. Do not apply a dry-between-waterings rule.",
+    "note": "Inadequate water may brown foliage; inspect for mealybugs.",
+    "commonProblems": [
+      "Inadequate water may brown foliage; inspect for mealybugs."
+    ],
+    "cultivationMethods": [
+      "Traditional soil",
+      "Aquatic / bog"
+    ],
+    "drainage": "Bog cultivation is an exception: retain the water-filled tray. Do not drain it just because it contains standing water.",
+    "source": "https://plants.ces.ncsu.edu/plants/cyperus-papyrus/",
+    "sources": [
+      {
+        "title": "NC State Extension · Cyperus papyrus",
+        "url": "https://plants.ces.ncsu.edu/plants/cyperus-papyrus/"
+      },
+      {
+        "title": "University of Maryland Extension · Watering indoor plants",
+        "url": "https://www.extension.umd.edu/resource/watering-indoor-plants"
+      }
+    ],
+    "lastReviewed": "2026-11-04"
+  },
+  {
+    "id": "ficus-benjamina",
+    "scientificName": "Ficus benjamina",
+    "name": "Weeping fig",
+    "commonNames": [
+      "Weeping fig"
+    ],
+    "synonyms": [],
+    "light": "Bright indirect light; avoid abrupt light changes.",
+    "water": "Water often enough to prevent the mix drying out completely.",
+    "note": "A move or cold drafts can cause leaf loss; inspect for scale, aphids and mites.",
+    "commonProblems": [
+      "A move or cold drafts can cause leaf loss; inspect for scale, aphids and mites."
+    ],
+    "cultivationMethods": [
+      "Traditional soil"
+    ],
+    "drainage": "Use a pot with drainage holes. Remove excess water in contact with the pot base after watering; keep humidity-tray water below the pot.",
+    "source": "https://plants.ces.ncsu.edu/plants/ficus-benjamina/",
+    "sources": [
+      {
+        "title": "NC State Extension · Ficus benjamina",
+        "url": "https://plants.ces.ncsu.edu/plants/ficus-benjamina/"
+      },
+      {
+        "title": "University of Maryland Extension · Watering indoor plants",
+        "url": "https://www.extension.umd.edu/resource/watering-indoor-plants"
+      }
+    ],
+    "lastReviewed": "2026-11-04"
+  },
+  {
+    "id": "nephrolepis-exaltata",
+    "scientificName": "Nephrolepis exaltata",
+    "name": "Boston fern",
+    "commonNames": [
+      "Boston fern"
+    ],
+    "synonyms": [],
+    "light": "Bright indirect light with high humidity.",
+    "water": "Keep the mix moist; do not let it dry out. Reduce water in winter while checking moisture.",
+    "note": "Regular dots on leaf undersides can be spores, not pests. Dry air favors mites and scale.",
+    "commonProblems": [
+      "Regular dots on leaf undersides can be spores, not pests. Dry air favors mites and scale."
+    ],
+    "cultivationMethods": [
+      "Traditional soil"
+    ],
+    "drainage": "Use a pot with drainage holes. Remove excess water in contact with the pot base after watering; keep humidity-tray water below the pot.",
+    "source": "https://plants.ces.ncsu.edu/plants/nephrolepis-exaltata/",
+    "sources": [
+      {
+        "title": "NC State Extension · Nephrolepis exaltata",
+        "url": "https://plants.ces.ncsu.edu/plants/nephrolepis-exaltata/"
+      },
+      {
+        "title": "University of Maryland Extension · Watering indoor plants",
+        "url": "https://www.extension.umd.edu/resource/watering-indoor-plants"
+      }
+    ],
+    "lastReviewed": "2026-11-04"
+  },
+  {
+    "id": "dracaena-sanderiana",
+    "scientificName": "Dracaena sanderiana",
+    "name": "Lucky bamboo",
+    "commonNames": [
+      "Lucky bamboo"
+    ],
+    "synonyms": [],
+    "light": "Bright indirect light indoors.",
+    "water": "In potting mix, keep it moist. Water-grown plants need a separate water-culture routine.",
+    "note": "Check for mealybugs, mites and scale; yellowing has several possible causes.",
+    "commonProblems": [
+      "Check for mealybugs, mites and scale; yellowing has several possible causes."
+    ],
+    "cultivationMethods": [
+      "Traditional soil",
+      "Hydroponic"
+    ],
+    "drainage": "Use a pot with drainage holes. Remove excess water in contact with the pot base after watering; keep humidity-tray water below the pot.",
+    "source": "https://plants.ces.ncsu.edu/plants/dracaena-sanderiana/",
+    "sources": [
+      {
+        "title": "NC State Extension · Dracaena sanderiana",
+        "url": "https://plants.ces.ncsu.edu/plants/dracaena-sanderiana/"
+      },
+      {
+        "title": "University of Maryland Extension · Watering indoor plants",
+        "url": "https://www.extension.umd.edu/resource/watering-indoor-plants"
+      }
+    ],
+    "lastReviewed": "2026-11-04"
+  },
+  {
+    "id": "spathiphyllum-wallisii",
+    "scientificName": "Spathiphyllum wallisii",
+    "name": "Wallis peace lily",
+    "commonNames": [
+      "Wallis peace lily",
+      "Peace lily",
+      "White sails"
+    ],
+    "synonyms": [],
+    "light": "Bright filtered light or partial shade; very deep shade can reduce flowering.",
+    "water": "Keep the potting mix moist during growth, with drainage; avoid leaving the pot in standing water.",
+    "note": "Confirm the species: many peace lilies sold as houseplants are hybrids.",
+    "commonProblems": [
+      "Deep shade can limit flowering. The reviewed RHS profile reports no major pest or disease problems."
+    ],
+    "source": "https://www.rhs.org.uk/plants/17623/spathiphyllum-wallisii/details",
+    "cultivationMethods": [
+      "Traditional soil"
+    ],
+    "drainage": "Use drainage holes and remove excess water touching the pot base after watering.",
+    "sources": [
+      {
+        "title": "RHS · Spathiphyllum wallisii",
+        "url": "https://www.rhs.org.uk/plants/17623/spathiphyllum-wallisii/details"
+      }
+    ],
+    "lastReviewed": "2026-11-05"
+  },
+  {
+    "id": "pachira-aquatica",
+    "scientificName": "Pachira aquatica",
+    "name": "Money tree",
+    "commonNames": [
+      "Money tree",
+      "Guiana chestnut",
+      "Money plant"
+    ],
+    "synonyms": [
+      "Bombax aquaticum"
+    ],
+    "light": "Indirect light or partial shade; direct sun can scorch leaves.",
+    "water": "Keep container mix moist but well drained. Despite its wetland origin, standing water around a potted plant can cause root rot.",
+    "note": "A braided trunk does not mean the tree needs a different watering rule.",
+    "commonProblems": [
+      "Watch for aphids, mealybugs, scale and fungus gnats. Dry soil can cause leaf drop."
+    ],
+    "source": "https://plants.ces.ncsu.edu/plants/pachira-aquatica/",
+    "cultivationMethods": [
+      "Traditional soil"
+    ],
+    "drainage": "Use drainage holes and remove excess water touching the pot base after watering.",
+    "sources": [
+      {
+        "title": "NC State Extension · Pachira aquatica",
+        "url": "https://plants.ces.ncsu.edu/plants/pachira-aquatica/"
+      }
+    ],
+    "lastReviewed": "2026-11-05"
+  },
+  {
+    "id": "aspidistra-elatior",
+    "scientificName": "Aspidistra elatior",
+    "name": "Cast iron plant",
+    "commonNames": [
+      "Cast iron plant",
+      "Barroom plant"
+    ],
+    "synonyms": [],
+    "light": "Partial to deep shade; avoid direct sun.",
+    "water": "Water regularly during active spring-to-autumn growth, checking the mix first; use less water in winter. It tolerates some dryness.",
+    "note": "This slow-growing plant tolerates less favorable indoor conditions, but still needs drainage.",
+    "commonProblems": [
+      "The reviewed source reports no serious pest problems."
+    ],
+    "source": "https://plants.ces.ncsu.edu/plants/aspidistra-elatior/",
+    "cultivationMethods": [
+      "Traditional soil"
+    ],
+    "drainage": "Use drainage holes and remove excess water touching the pot base after watering.",
+    "sources": [
+      {
+        "title": "NC State Extension · Aspidistra elatior",
+        "url": "https://plants.ces.ncsu.edu/plants/aspidistra-elatior/"
+      }
+    ],
+    "lastReviewed": "2026-11-05"
+  },
+  {
+    "id": "asplenium-nidus",
+    "scientificName": "Asplenium nidus",
+    "name": "Bird's nest fern",
+    "commonNames": [
+      "Bird's nest fern",
+      "Nest fern"
+    ],
+    "synonyms": [],
+    "light": "Bright filtered light or light shade; too much sun can yellow the fronds.",
+    "water": "Keep the porous potting medium moist; do not let it become dry. Provide drainage.",
+    "note": "Handle the fragile fronds gently.",
+    "commonProblems": [
+      "Watch for scale and mealybugs. Leaf diseases and chemical sensitivity are possible."
+    ],
+    "source": "https://plants.ces.ncsu.edu/plants/asplenium-nidus/",
+    "cultivationMethods": [
+      "Traditional soil"
+    ],
+    "drainage": "Use drainage holes and remove excess water touching the pot base after watering.",
+    "sources": [
+      {
+        "title": "NC State Extension · Asplenium nidus",
+        "url": "https://plants.ces.ncsu.edu/plants/asplenium-nidus/"
+      }
+    ],
+    "lastReviewed": "2026-11-05"
+  },
+  {
+    "id": "schlumbergera-truncata",
+    "scientificName": "Schlumbergera truncata",
+    "name": "Thanksgiving cactus",
+    "commonNames": [
+      "Thanksgiving cactus",
+      "Crab cactus",
+      "Holiday cactus"
+    ],
+    "synonyms": [
+      "Cactus truncatus",
+      "Epiphyllum truncatum",
+      "Zygocactus truncatus"
+    ],
+    "light": "Bright filtered winter light, with protection from strong summer sun.",
+    "water": "Keep the draining mix moist during growth without overwatering. This rainforest cactus is not a desert cactus.",
+    "note": "Many holiday cacti are hybrids; confirm the species before applying a species-specific routine.",
+    "commonProblems": [
+      "Overwatering can rot roots. Sudden light or temperature changes can cause bud drop."
+    ],
+    "source": "https://plants.ces.ncsu.edu/plants/schlumbergera-truncata/",
+    "cultivationMethods": [
+      "Traditional soil"
+    ],
+    "drainage": "Use drainage holes and remove excess water touching the pot base after watering.",
+    "sources": [
+      {
+        "title": "NC State Extension · Schlumbergera truncata",
+        "url": "https://plants.ces.ncsu.edu/plants/schlumbergera-truncata/"
+      }
+    ],
+    "lastReviewed": "2026-11-05"
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "name": "leaftori-reliable-ai",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A focused engineering case study in bounded on-device inference, abstention, and fail-safe mobile data handling.",
+  "scripts": {
+    "test": "node --import tsx --test tests/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.6",
+    "tsx": "4.23.15",
+    "typescript": "6.0.3"
+  }
+}
+
