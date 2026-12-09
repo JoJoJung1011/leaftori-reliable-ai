@@ -6,4 +6,7 @@
 - Model card: https://aiyprojects.withgoogle.com/models/
 - Runtime: `react-native-fast-tflite` (MIT).
 
+The full app uses this model. This repository includes its label list, but not
+the `plants-v1.tflite` binary or the native inference adapter.
+
 This is a supplemental on-device signal. The model was trained with iNaturalist imagery and its class coverage is not a guarantee of accuracy for common indoor cultivars or every region. PlantNet remains the primary result. Do not treat its scores as calibrated confidence.

@@ -1,28 +1,16 @@
-# Public scope
+# What's in this repo
 
-This repository was prepared as a code-review sample from a larger private
-mobile application workspace.
+I pulled out the identification policies, timeout helpers, and humidity
+summarizer so they're easy to read and test on their own. Their tests, plant
+labels, and care-profile data are included too.
 
-## Included
+The screenshots show the app during development. The journal entry was used
+for testing; it isn't a verified identification result.
 
-- representative reliability and policy modules;
-- the data files required to run those modules;
-- focused tests;
-- architecture and validation documentation; and
-- one product screenshot with no user information.
+The full app also has screens, local storage, reminders, photo handling, and a
+beta API. Those aren't included here, so this repo won't launch the mobile app
+or serve an identification endpoint.
 
-## Excluded
-
-- `.env` files, API keys, beta access tokens, and signing material;
-- temporary relay hostnames and private service configuration;
-- user photos, plant journals, location records, and device backups;
-- build outputs, native binaries, provisioning profiles, and test logs;
-- private screening-worker implementation and operator scripts;
-- the TFLite binary and the complete application UI; and
-- unrelated marketing-site code.
-
-The extract is intentionally not deployable as a complete service. Its purpose
-is to make a narrow set of engineering decisions reviewable without expanding
-the public attack surface or implying that omitted production dependencies are
-available.
-
+Credentials, beta access codes, user records, device logs, signing files, and
+build outputs stay in the private workspace. The TFLite binary is also omitted;
+its source is linked in the model attribution note.

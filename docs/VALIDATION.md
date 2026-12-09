@@ -1,54 +1,29 @@
-# Validation record
+# Test notes
 
-## Reproducible checks in this repository
-
-Run:
+The public extract has 19 tests. At its initial publication, all 19 passed,
+along with the TypeScript check.
 
 ```sh
-npm install
+npm ci
 npm test
 npm run typecheck
 ```
 
-Current extract result: **19 passed, 0 failed**, with TypeScript checking also
-passing.
+The cases I wanted to keep visible here are a local operation that never
+finishes, a result arriving after its photo request has timed out, a tensor
+format that doesn't match the labels, and candidates the local model can't
+represent. There are also tests for ambiguous species results and stalled
+network/body-decoding operations.
 
-The focused suite covers:
+For weather, the tests use fixed timestamps and constructed intervals. They
+check duration weighting, clipping to a day, gaps, overlaps, bad units, and
+invalid values.
 
-- timeout fallback for a native operation that never settles;
-- prevention of overlapping or stale optional results;
-- recovery after a rejected model load;
-- tensor data-type, shape, and label-count mismatches;
-- vocabulary validation, sorting, and deduplication;
-- refusal to compare provider candidates outside the local model's coverage;
-- species, genus, and unresolved recommendation outcomes;
-- whole-operation deadlines when abort is ignored;
-- correct duration weighting of NWS intervals; and
-- rejection of incomplete, overlapping, invalid, stale, or unit-mismatched
-  environmental data.
+These tests don't measure plant-recognition accuracy. The full app has had
+small photo evaluations and device checks, but I still need a larger,
+representative set before making an accuracy claim. This extract also doesn't
+run the native TFLite runtime or make live provider requests.
 
-## Evidence boundaries
-
-Passing these tests establishes behavior of the included policy and utility
-modules. It does not establish:
-
-- plant-identification accuracy on a representative population;
-- calibration of model scores;
-- medical, agricultural, or disease-diagnosis validity;
-- production latency, throughput, or GPU performance;
-- Android/iOS device compatibility for this extract;
-- availability of the private screening service or primary provider; or
-- readiness for an app-store release.
-
-The source product has broader application, server, browser, simulator, and
-physical-device checks. Those operational logs are intentionally not included
-because they contain environment-specific details and are not required to audit
-the policies in this repository.
-
-## Model artifact
-
-The production workspace uses Google AIY Plants V1 as a supplemental TFLite
-classifier. The model binary is omitted from this case-study repository; only
-the label vocabulary and attribution note required by the included policy code
-are present. See `assets/models/AIY-PLANTS-V1.md`.
-
+The model binary is left out. Its label list is included so the coverage policy
+can run; model source and attribution are in
+[`AIY-PLANTS-V1.md`](../assets/models/AIY-PLANTS-V1.md).

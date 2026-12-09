@@ -1,102 +1,75 @@
-# Leaftori — Reliable Mobile AI Case Study
+# Leaftori
 
-Leaftori is a local-first plant-care application built with React Native,
-TypeScript, and Expo. This repository is a focused, reviewable extract of the
-reliability work behind its photo-identification and environmental-data paths.
+A plant-care app I've been building with React Native, Expo, and TypeScript.
+You can keep a plant journal, add photos, check care guidance, and use a photo
+to look up a plant.
 
-It is not a complete app release. Private beta infrastructure, provider
-credentials, device logs, user data, production identifiers, and the full UI
-workspace are deliberately excluded.
+<p>
+  <img src="assets/screenshots/plant-journal.jpg" alt="Plant journal with a watering follow-up and the turtle companion" width="290" />
+  <img src="assets/screenshots/add-plant.jpg" alt="Add Plant screen with a nickname field and optional species details" width="290" />
+</p>
 
-![Leaftori guide on a mobile screen](assets/screenshots/leaftori-guide.jpg)
+*Screens from an earlier development build, when the app was still labeled
+PlantPal. The plant shown is a test entry.*
 
-## Engineering questions
+I wanted the everyday part of the app to stay simple: add a nickname, keep track
+of changes, and check the plant before watering it. Photo identification is
+useful, but a guess about a species shouldn't automatically become care advice.
 
-This case study answers four practical questions:
+This repo contains a small selection of the code behind identification and
+weather handling. The full mobile app is in a separate workspace.
 
-1. How can optional on-device inference help without delaying the primary user
-   flow?
-2. How should a closed-set classifier behave when the provider returns a class
-   outside its vocabulary?
-3. When should an identification system reduce precision or abstain instead of
-   inventing certainty?
-4. How can interval-based environmental data be summarized without hiding gaps,
-   overlaps, or invalid units?
+## A few things I worked through
 
-## What the code demonstrates
+### Keeping the local model from holding up a photo request
 
-- A strict tensor contract for a quantized TFLite model: input/output count,
-  data type, shape, and label count must all match before scores are read.
-- A 2.5-second optional-check boundary that prevents a slow native model from
-  blocking the primary request or leaking an old photo's result into a new one.
-- Coverage-aware reconciliation: a closed-set local model cannot override or
-  dispute a species it cannot represent.
-- Conservative taxonomic resolution: ambiguous evidence becomes a genus-level
-  result or an explicit unresolved state, never a convenient supported species.
-- Whole-operation deadlines that still return control when a dependency ignores
-  cancellation or stalls while decoding a response body.
-- Time-weighted NWS humidity aggregation that rejects incomplete, overlapping,
-  stale, invalid, or unit-mismatched interval data.
+Pl@ntNet provides the main identification. I also integrated a TFLite classifier
+as an optional second signal. It gets 2.5 seconds before the app continues
+without it.
 
-## System overview
+The awkward part is that timing out doesn't necessarily stop native inference.
+If the user chooses another photo while the old operation is still running, I
+skip the local check for the new request. The old result can't be reused for
+the new photo. That behavior lives in
+[`optionalCheck.ts`](src/services/optionalCheck.ts), with tests for a hanging
+operation and late results.
 
-```mermaid
-flowchart LR
-    Photo[User-authorized photo] --> Screen[Required subject screening]
-    Screen --> Primary[Primary identification provider]
-    Photo --> Local[Optional on-device TFLite model]
-    Local --> Bound{2.5 s boundary}
-    Primary --> Resolve[Coverage-aware resolver]
-    Bound -->|comparable signal or fallback| Resolve
-    Resolve -->|exact evidence| Species[Reviewed species]
-    Resolve -->|same-genus ambiguity| Genus[Genus-level result]
-    Resolve -->|conflict or unsupported| Abstain[Unresolved]
-```
+### Knowing when the models can't be compared
 
-The local classifier is supplemental. It cannot turn a provider suggestion into
-proof, and failure or timeout does not remove a usable primary result.
+The local classifier doesn't have every plant in its label set. For example,
+it contains *Monstera deliciosa* but not *Ficus elastica*. A high Monstera score
+doesn't help settle a result that includes Ficus if the local model couldn't
+have chosen Ficus in the first place.
 
-## Run the focused checks
+[`localModelPolicy.mjs`](server/localModelPolicy.mjs) checks that coverage before
+comparing the results. Separately,
+[`recommendationPolicy.mjs`](server/recommendationPolicy.mjs) can return a genus
+or leave the identity unresolved when the evidence is too ambiguous. Exact
+species results are limited to the 30 species with reviewed care profiles.
+
+### Getting the weather summary right
+
+The humidity data from NWS comes in intervals of different lengths. Averaging
+the rows would give each interval the same weight, even if one lasts much longer
+than another.
+
+[`weatherHumidity.ts`](src/services/weatherHumidity.ts) weights each value by
+its duration over the next 24 hours. If the data has gaps or overlapping
+intervals, it leaves the summary out.
+
+## Running the tests
 
 ```sh
-npm install
+npm ci
 npm test
 npm run typecheck
 ```
 
-The 19 focused tests exercise hanging optional work, stale-result isolation, tensor
-contract rejection, closed-set coverage, conservative taxonomic resolution,
-deadline behavior, and interval validation.
+There are 19 tests in this extract. They cover the cases above, tensor format
+checks, and request deadlines. They check code behavior; recognition accuracy
+still needs a larger evaluation set.
 
-## Repository map
+More detail: [implementation notes](docs/ARCHITECTURE.md),
+[test notes](docs/VALIDATION.md), and [what's included](docs/PUBLIC_SCOPE.md).
 
-| Path | Purpose |
-| --- | --- |
-| `src/services/optionalCheck.ts` | Bounds and isolates optional native work. |
-| `src/services/localModelInput.ts` | Verifies the TFLite tensor contract. |
-| `server/localModelPolicy.mjs` | Validates hints and enforces vocabulary coverage. |
-| `server/recommendationPolicy.mjs` | Resolves species, genus, or abstention. |
-| `src/services/requestTimeout.ts` | Bounds complete asynchronous operations. |
-| `src/services/weatherHumidity.ts` | Validates and weights NWS time intervals. |
-| `tests/` | Focused regression cases for the included modules. |
-| `docs/ARCHITECTURE.md` | Boundaries, data flow, and design rationale. |
-| `docs/VALIDATION.md` | Reproducible checks and explicit limitations. |
-| `docs/PUBLIC_SCOPE.md` | What was intentionally excluded from publication. |
-
-## Why this is a case study
-
-The full product combines native UI, local persistence, notification flows,
-weather context, a private screening worker, and an authenticated beta API. A
-smaller extract makes the reliability decisions easier to audit and avoids
-publishing operational details that are unrelated to the engineering argument.
-
-No CUDA, GPU benchmark, or production-scale inference claim is made here. The
-value of this sample is the explicit contracts around uncertain model output,
-bounded execution, validation, and reproducible failure cases.
-
-## Author
-
-**Joelis Jung (정새하)**  
-Bioengineering student at Santa Clara University  
-[GitHub profile](https://github.com/JoJoJung1011)
-
+[Joelis Jung](https://github.com/JoJoJung1011)

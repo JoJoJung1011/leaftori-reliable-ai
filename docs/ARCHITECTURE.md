@@ -1,73 +1,53 @@
-# Architecture notes
+# Implementation notes
 
-## Design goal
+These notes cover the pieces included in this repo. The mobile screens and the
+running identification service are in the full app workspace.
 
-The identification path should remain useful when an optional component is
-slow, unavailable, or unable to represent the provider's candidates. It should
-also communicate uncertainty without silently converting a broad suggestion
-into an exact species.
+## The optional local check
 
-## Trust and responsibility boundaries
+The main identification comes from Pl@ntNet. The app can also run Google AIY
+Plants V1 locally and send its top three labels with the photo request.
 
-| Boundary | Responsibility | Failure behavior |
-| --- | --- | --- |
-| Mobile photo preparation | Prepare only the user-selected image and validate the local model contract. | Skip the supplemental signal. |
-| Optional local inference | Produce at most three vocabulary-backed hints inside a short budget. | Return an empty hint list; do not block the primary path. |
-| Primary provider | Return ranked botanical candidates. | Surface an identification error; do not fabricate a local-only answer. |
-| Server reconciliation | Compare signals only when the local vocabulary covers every relevant candidate. | Preserve the primary ordering and mark the local check as skipped. |
-| Recommendation policy | Choose species, genus, or unresolved output from the available evidence. | Reduce precision or abstain. |
-| Care-profile boundary | Enable exact-species care only inside the reviewed profile set. | Keep care guidance limited. |
+Before reading the local model's output, `validateLocalModelTensors` checks for
+one uint8 input with shape `[1, 224, 224, 3]` and one uint8 output whose label
+count matches the vocabulary. A different model format should fail here rather
+than produce plausible-looking scores from the wrong bytes.
 
-## Optional work is isolated, not merely timed
+`createOptionalCheck` allows one active operation at a time. After 2.5 seconds,
+the caller gets an empty result. The underlying native task may still be
+running, so subsequent calls also get an empty result until it finishes. Its
+late result belongs only to the original request. A failed task clears the
+active slot so a later attempt can retry.
 
-`createOptionalCheck` maintains one active operation. If native inference times
-out, that operation may still be running because not every native dependency
-honors cancellation. A second photo therefore receives an immediate fallback
-until the old task settles. The old result is discarded instead of being reused
-for the new photo.
+## Comparing labels
 
-This addresses two different risks:
+`parseLocalPlantHints` accepts up to three hints. Names must be in the model's
+vocabulary and scores must be finite numbers between 0 and 1. Duplicate names
+keep the higher score.
 
-- latency: optional work must not delay the main path; and
-- cross-request contamination: late results must not attach to a different
-  photo.
+`reconcileLocalPlantHints` compares results only if the local vocabulary contains
+all the provider candidates being considered. Otherwise it returns
+`skippedCoverage: true` and keeps the provider's recommendation.
 
-## Closed-set coverage rule
+When coverage is complete, local hints can influence an ambiguous recommendation.
+That selection still goes through `resolveRecommendation`: a local match alone
+doesn't establish an exact species. The final result can be a reviewed species,
+a genus, or an unresolved identity. The tests include same-genus and cross-genus
+ambiguity, along with a clear result outside the care-profile list.
 
-A classifier can only compare labels that exist in its vocabulary. If the
-primary provider returns `Ficus elastica` but the bundled model does not contain
-that class, a high score for `Monstera deliciosa` is not contrary evidence. The
-resolver sets `skippedCoverage` and leaves the provider recommendation intact.
+## Request timeouts
 
-Hints are accepted only when they have a known label, a finite score in
-`[0, 1]`, a bounded scientific-name length, and a maximum list size of three.
-Duplicate normalized names keep only their strongest score.
+Both timeout helpers wrap the complete operation, including JSON decoding. They
+abort cooperative work and also race it against a timer, since a dependency
+can ignore the abort signal. This returns control to the caller even when the
+underlying promise never settles.
 
-## Precision ladder
+## Humidity intervals
 
-The recommendation policy has three output levels:
+`summarizeOutdoorHumidity` reads NWS grid values in percent, clips them to the
+next 24 hours, and sorts them by start time. Each interval must begin exactly
+where the previous one ended. Gaps or overlaps make the summary unavailable.
 
-1. **Species** — exact evidence and a reviewed species profile.
-2. **Genus** — exact evidence outside the reviewed set, or ambiguity where the
-   leading candidates agree at genus level.
-3. **Unresolved** — cross-genus conflict, unsupported ambiguity, or no usable
-   candidate.
-
-The policy never substitutes a lower-ranked familiar plant merely because the
-application has a care profile for it.
-
-## Deadline semantics
-
-The client timeout and server deadline race the complete asynchronous operation,
-not only the initial network response. This includes response-body decoding and
-dependencies that ignore `AbortSignal`. Cooperative work is aborted, while the
-race guarantees that control still returns to the caller.
-
-## Environmental interval semantics
-
-NWS grid humidity values describe ISO-8601 intervals, which may have different
-durations. The summarizer clips intervals to the next 24 hours, sorts them,
-requires exact continuous coverage, and calculates a duration-weighted average.
-Gaps, overlaps, invalid values, stale intervals, and unexpected units return no
-summary.
-
+The average is the sum of `humidity × interval duration`, divided by 24 hours.
+For example, six hours at 20% and eighteen hours at 80% gives 65%, rather than
+the 50% you'd get by averaging the two rows.
