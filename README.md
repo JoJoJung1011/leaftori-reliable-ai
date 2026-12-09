@@ -5,8 +5,8 @@ You can keep a plant journal, add photos, check care guidance, and use a photo
 to look up a plant.
 
 <p>
-  <img src="assets/screenshots/plant-journal.jpg" alt="Plant journal with a watering follow-up and the turtle companion" width="290" />
-  <img src="assets/screenshots/add-plant.jpg" alt="Add Plant screen with a nickname field and optional species details" width="290" />
+  <img src="assets/screenshots/plant-journal.jpg" alt="Plant journal with a watering follow-up and the turtle companion" height="480" />
+  <img src="assets/screenshots/add-plant.jpg" alt="Add Plant screen with a nickname field and optional species details" height="480" />
 </p>
 
 *Screens from an earlier development build, when the app was still labeled
